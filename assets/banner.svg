@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="title desc">
+  <title id="title">iOS Sideloading Guide</title>
+  <desc id="desc">A dark blue technology banner with a stylised phone outline and the title iOS Sideloading Guide.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/>
+      <stop offset=".55" stop-color="#172554"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6875ff"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <pattern id="dots" width="34" height="34" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#94a3b8" opacity=".25"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="440" rx="30" fill="url(#bg)"/>
+  <rect width="1600" height="440" rx="30" fill="url(#dots)"/>
+  <circle cx="1340" cy="80" r="300" fill="#4f46e5" opacity=".13"/>
+  <circle cx="1540" cy="390" r="260" fill="#06b6d4" opacity=".12"/>
+  <path d="M0 360 C340 260 500 510 880 350 S1310 235 1600 310" fill="none" stroke="url(#glow)" stroke-opacity=".25" stroke-width="2"/>
+  <g transform="translate(1160 65)">
+    <rect x="28" y="0" width="190" height="310" rx="34" fill="#111827" stroke="#90a4ff" stroke-width="4"/>
+    <rect x="42" y="24" width="162" height="258" rx="22" fill="#0f1b3d" stroke="#334155" stroke-width="2"/>
+    <rect x="98" y="12" width="52" height="7" rx="4" fill="#64748b"/>
+    <circle cx="123" cy="297" r="7" fill="#334155"/>
+    <rect x="70" y="83" width="86" height="86" rx="24" fill="url(#glow)" opacity=".95"/>
+    <path d="M113 105 L113 145 M93 125 L133 125" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+    <rect x="67" y="194" width="112" height="8" rx="4" fill="#64748b" opacity=".8"/>
+    <rect x="67" y="213" width="80" height="8" rx="4" fill="#64748b" opacity=".55"/>
+    <rect x="67" y="232" width="98" height="8" rx="4" fill="#64748b" opacity=".35"/>
+  </g>
+  <g transform="translate(112 116)">
+    <rect x="0" y="0" width="124" height="7" rx="4" fill="url(#glow)"/>
+    <text x="0" y="92" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="60" font-weight="800" letter-spacing="-2">iOS SIDELOADING</text>
+    <text x="0" y="160" fill="#f8fafc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="60" font-weight="800" letter-spacing="-2">GUIDE</text>
+    <text x="2" y="213" fill="#cbd5e1" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="500">Install your apps. Understand signing. Stay secure.</text>
+    <g transform="translate(2 254)" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="16" font-weight="700">
+      <rect x="0" y="0" width="118" height="38" rx="19" fill="#24345d" stroke="#6275d9"/>
+      <text x="59" y="25" text-anchor="middle" fill="#dbeafe">NO JAILBREAK</text>
+      <rect x="132" y="0" width="140" height="38" rx="19" fill="#123d54" stroke="#22b8cf"/>
+      <text x="202" y="25" text-anchor="middle" fill="#cffafe">BEGINNER FRIENDLY</text>
+      <rect x="286" y="0" width="122" height="38" rx="19" fill="#24345d" stroke="#6275d9"/>
+      <text x="347" y="25" text-anchor="middle" fill="#dbeafe">SAFETY FIRST</text>
+    </g>
+  </g>
+</svg>
