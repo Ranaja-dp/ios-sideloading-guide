@@ -35,5 +35,5 @@ This project prioritises primary vendor documentation. UI labels, platform requi
 - Prefer official vendor websites, source repositories and documentation.
 - Do not link to piracy sites, certificate vendors, cracked application catalogues or download mirrors.
 - Re-check release instructions when tools update.
-- If an official source moves, update the link and record the change in [CHANGELOG](../CHANGELOG.md).
+- If an official source moves, update the link and record the change in [CHANGELOG](https://github.com/Ranaja-dp/ios-sideloading-guide/blob/main/CHANGELOG.md).
 - Report outdated or inaccurate details through the repository's issue tracker.
