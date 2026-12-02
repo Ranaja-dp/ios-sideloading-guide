@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this guide, please cite it as a documentation resource."
+title: "iOS Sideloading Guide"
+type: software
+authors:
+  - family-names: "Ranaja-dp"
+repository-code: "https://github.com/Ranaja-dp/ios-sideloading-guide"
+url: "https://github.com/Ranaja-dp/ios-sideloading-guide"
+license: MIT
+date-released: 2026-12-02
