@@ -1,0 +1,63 @@
+site_name: iOS Sideloading Guide
+site_description: A practical, safety-first guide to installing apps on iPhone and iPad
+site_url: https://ranaja-dp.github.io/ios-sideloading-guide/
+repo_url: https://github.com/Ranaja-dp/ios-sideloading-guide
+repo_name: Ranaja-dp/ios-sideloading-guide
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.instant
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - content.action.edit
+  palette:
+    - scheme: slate
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - scheme: default
+      primary: indigo
+      accent: cyan
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+
+nav:
+  - Home: index.md
+  - Getting started:
+      - Choose a method: choose-a-method.md
+      - Sideloading fundamentals: fundamentals.md
+  - Installation methods:
+      - AltStore Classic: methods/altstore-classic.md
+      - SideStore: methods/sidestore.md
+      - Sideloadly: methods/sideloadly.md
+      - Alternative distribution: methods/alternative-distribution.md
+  - Safety and support:
+      - Security checklist: security.md
+      - Troubleshooting: troubleshooting.md
+      - FAQ: faq.md
+      - Sources: sources.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - footnotes
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences
+  - tables
+  - toc:
+      permalink: true
+
+extra_css:
+  - assets/extra.css
+
+copyright: Independent community documentation. Not affiliated with Apple or the listed tools.
